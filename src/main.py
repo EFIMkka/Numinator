@@ -9,9 +9,8 @@ def start():
     print(greet())
 
     user_num = user_input()
-    list_for_game = generate_list_for_game()
-
-    game_result = numinator(list_for_game, user_num)
+    list_for_game = generate_list_for_game(user_num)
+    game_result = numinator(list_for_game)
 
     print(show_game_result(game_result))
 
