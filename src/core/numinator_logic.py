@@ -1,4 +1,4 @@
-def numinator(mas: list[int], num: int) -> int | None:
+def numinator(mas: list[int]) -> int | None:
     low_cap = 0
     high_cap = len(mas) - 1
 
